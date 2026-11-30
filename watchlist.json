@@ -1,76 +1,76 @@
 {
- "date": "2026-11-27",
+ "date": "2026-11-30",
  "tickers": [
   {
-   "symbol": "LI",
-   "bias": "LONG",
-   "conf": 60,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "CENT",
-   "bias": "SHORT",
-   "conf": 54,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "RKT",
+   "symbol": "TXR",
    "bias": "LONG",
    "conf": 52,
    "source": "trade_setup"
   },
   {
-   "symbol": "CENTA",
-   "bias": "SHORT",
-   "conf": 50,
+   "symbol": "IQMX",
+   "bias": "LONG",
+   "conf": 52,
    "source": "trade_setup"
   },
   {
-   "symbol": "NTNX",
-   "bias": "SHORT",
-   "conf": 39,
+   "symbol": "BBD",
+   "bias": "LONG",
+   "conf": 48,
    "source": "trade_setup"
   },
   {
-   "symbol": "CAR",
+   "symbol": "XP",
+   "bias": "LONG",
+   "conf": 42,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "ABEV",
+   "bias": "LONG",
+   "conf": 41,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "UGP",
+   "bias": "LONG",
+   "conf": 40,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "KNTK",
    "bias": "LONG",
    "conf": 38,
    "source": "trade_setup"
   },
   {
-   "symbol": "XE",
-   "bias": "SHORT",
-   "conf": 35,
+   "symbol": "ITUB",
+   "bias": "LONG",
+   "conf": 25,
+   "source": "insider_setup"
+  },
+  {
+   "symbol": "SBSW",
+   "bias": "LONG",
+   "conf": 24,
    "source": "trade_setup"
   },
   {
    "symbol": "SNDK",
    "bias": "SHORT",
-   "conf": 31,
+   "conf": 21,
    "source": "trade_setup"
   },
   {
-   "symbol": "LBTYB",
-   "bias": "SHORT",
-   "conf": 28,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "HPQ",
+   "symbol": "INTR",
    "bias": "LONG",
-   "conf": 23,
+   "conf": 21,
    "source": "insider_setup"
   },
   {
-   "symbol": "JOBY",
-   "bias": "SHORT",
-   "conf": 23,
-   "source": "insider_setup"
-  },
-  {
-   "symbol": "BBD",
+   "symbol": "LFTO",
    "bias": "LONG",
-   "conf": 17,
+   "conf": 16,
    "source": "trade_setup"
   }
  ]
