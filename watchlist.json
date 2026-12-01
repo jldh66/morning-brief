@@ -1,40 +1,46 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "tickers": [
   {
-   "symbol": "TXR",
+   "symbol": "LIND",
    "bias": "LONG",
-   "conf": 52,
+   "conf": 55,
    "source": "trade_setup"
   },
   {
-   "symbol": "IQMX",
+   "symbol": "RIG",
    "bias": "LONG",
-   "conf": 52,
+   "conf": 54,
    "source": "trade_setup"
   },
   {
-   "symbol": "BBD",
+   "symbol": "KRSA",
    "bias": "LONG",
-   "conf": 48,
+   "conf": 51,
    "source": "trade_setup"
   },
   {
-   "symbol": "XP",
+   "symbol": "SMMT",
+   "bias": "LONG",
+   "conf": 45,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "URBN",
+   "bias": "SHORT",
+   "conf": 44,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "VSXY",
    "bias": "LONG",
    "conf": 42,
    "source": "trade_setup"
   },
   {
-   "symbol": "ABEV",
+   "symbol": "TGLS",
    "bias": "LONG",
-   "conf": 41,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "UGP",
-   "bias": "LONG",
-   "conf": 40,
+   "conf": 38,
    "source": "trade_setup"
   },
   {
@@ -44,32 +50,20 @@
    "source": "trade_setup"
   },
   {
-   "symbol": "ITUB",
+   "symbol": "JBS",
    "bias": "LONG",
-   "conf": 25,
-   "source": "insider_setup"
-  },
-  {
-   "symbol": "SBSW",
-   "bias": "LONG",
-   "conf": 24,
+   "conf": 37,
    "source": "trade_setup"
   },
   {
-   "symbol": "SNDK",
-   "bias": "SHORT",
-   "conf": 21,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "INTR",
+   "symbol": "MRNA",
    "bias": "LONG",
-   "conf": 21,
+   "conf": 23,
    "source": "insider_setup"
   },
   {
-   "symbol": "LFTO",
-   "bias": "LONG",
+   "symbol": "BBWI",
+   "bias": "NEUTRAL",
    "conf": 16,
    "source": "trade_setup"
   }
