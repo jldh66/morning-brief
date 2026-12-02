@@ -1,71 +1,95 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "tickers": [
   {
-   "symbol": "LIND",
-   "bias": "LONG",
-   "conf": 55,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "RIG",
-   "bias": "LONG",
-   "conf": 54,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "KRSA",
-   "bias": "LONG",
-   "conf": 51,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "SMMT",
-   "bias": "LONG",
-   "conf": 45,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "URBN",
+   "symbol": "GRFS",
    "bias": "SHORT",
-   "conf": 44,
+   "conf": 53,
    "source": "trade_setup"
   },
   {
-   "symbol": "VSXY",
+   "symbol": "DAN",
+   "bias": "SHORT",
+   "conf": 49,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "PII",
+   "bias": "SHORT",
+   "conf": 48,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "BHF",
+   "bias": "LONG",
+   "conf": 47,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "ACIW",
+   "bias": "SHORT",
+   "conf": 47,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "SHOO",
+   "bias": "SHORT",
+   "conf": 42,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "RKT",
    "bias": "LONG",
    "conf": 42,
    "source": "trade_setup"
   },
   {
-   "symbol": "TGLS",
-   "bias": "LONG",
-   "conf": 38,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "KNTK",
-   "bias": "LONG",
-   "conf": 38,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "JBS",
+   "symbol": "ATEX",
    "bias": "LONG",
    "conf": 37,
    "source": "trade_setup"
   },
   {
-   "symbol": "MRNA",
+   "symbol": "SIG",
+   "bias": "LONG",
+   "conf": 34,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "MRVL",
+   "bias": "LONG",
+   "conf": 32,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "BE",
    "bias": "LONG",
    "conf": 23,
    "source": "insider_setup"
   },
   {
-   "symbol": "BBWI",
-   "bias": "NEUTRAL",
-   "conf": 16,
-   "source": "trade_setup"
+   "symbol": "APLD",
+   "bias": "LONG",
+   "conf": 23,
+   "source": "insider_setup"
+  },
+  {
+   "symbol": "SNAP",
+   "bias": "LONG",
+   "conf": 22,
+   "source": "insider_setup"
+  },
+  {
+   "symbol": "CBRS",
+   "bias": "LONG",
+   "conf": 19,
+   "source": "insider_setup"
+  },
+  {
+   "symbol": "NIO",
+   "bias": "LONG",
+   "conf": 19,
+   "source": "insider_setup"
   }
  ]
 }
