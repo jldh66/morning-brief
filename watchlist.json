@@ -1,94 +1,88 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "tickers": [
+  {
+   "symbol": "DNTH",
+   "bias": "SHORT",
+   "conf": 51,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "AEO",
+   "bias": "SHORT",
+   "conf": 43,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "QNT",
+   "bias": "LONG",
+   "conf": 42,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "ALMR",
+   "bias": "LONG",
+   "conf": 42,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "VGNT",
+   "bias": "SHORT",
+   "conf": 41,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "LYCA",
+   "bias": "LONG",
+   "conf": 41,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "PI",
+   "bias": "LONG",
+   "conf": 39,
+   "source": "trade_setup"
+  },
   {
    "symbol": "GRFS",
    "bias": "SHORT",
-   "conf": 53,
+   "conf": 38,
    "source": "trade_setup"
   },
   {
-   "symbol": "DAN",
-   "bias": "SHORT",
-   "conf": 49,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "PII",
-   "bias": "SHORT",
-   "conf": 48,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "BHF",
+   "symbol": "ELVN",
    "bias": "LONG",
-   "conf": 47,
+   "conf": 35,
    "source": "trade_setup"
   },
   {
-   "symbol": "ACIW",
-   "bias": "SHORT",
-   "conf": 47,
+   "symbol": "HGV",
+   "bias": "NEUTRAL",
+   "conf": 25,
    "source": "trade_setup"
   },
   {
-   "symbol": "SHOO",
-   "bias": "SHORT",
-   "conf": 42,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "RKT",
+   "symbol": "USAR",
    "bias": "LONG",
-   "conf": 42,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "ATEX",
-   "bias": "LONG",
-   "conf": 37,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "SIG",
-   "bias": "LONG",
-   "conf": 34,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "MRVL",
-   "bias": "LONG",
-   "conf": 32,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "BE",
-   "bias": "LONG",
-   "conf": 23,
+   "conf": 24,
    "source": "insider_setup"
   },
   {
-   "symbol": "APLD",
-   "bias": "LONG",
-   "conf": 23,
+   "symbol": "F",
+   "bias": "SHORT",
+   "conf": 24,
    "source": "insider_setup"
   },
   {
-   "symbol": "SNAP",
-   "bias": "LONG",
+   "symbol": "LFST",
+   "bias": "SHORT",
    "conf": 22,
    "source": "insider_setup"
   },
   {
-   "symbol": "CBRS",
+   "symbol": "SMMT",
    "bias": "LONG",
-   "conf": 19,
-   "source": "insider_setup"
-  },
-  {
-   "symbol": "NIO",
-   "bias": "LONG",
-   "conf": 19,
+   "conf": 20,
    "source": "insider_setup"
   }
  ]
