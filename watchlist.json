@@ -1,88 +1,88 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "tickers": [
   {
-   "symbol": "DNTH",
-   "bias": "SHORT",
-   "conf": 51,
+   "symbol": "SAIC",
+   "bias": "LONG",
+   "conf": 52,
    "source": "trade_setup"
   },
   {
-   "symbol": "AEO",
+   "symbol": "DOO",
    "bias": "SHORT",
-   "conf": 43,
+   "conf": 52,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "DSGX",
+   "bias": "SHORT",
+   "conf": 49,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "SGHC",
+   "bias": "LONG",
+   "conf": 49,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "VSXY",
+   "bias": "SHORT",
+   "conf": 48,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "RGTI",
+   "bias": "LONG",
+   "conf": 47,
    "source": "trade_setup"
   },
   {
    "symbol": "QNT",
    "bias": "LONG",
-   "conf": 42,
+   "conf": 47,
    "source": "trade_setup"
   },
   {
-   "symbol": "ALMR",
-   "bias": "LONG",
-   "conf": 42,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "VGNT",
+   "symbol": "PATH",
    "bias": "SHORT",
-   "conf": 41,
+   "conf": 44,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "DOCU",
+   "bias": "SHORT",
+   "conf": 43,
    "source": "trade_setup"
   },
   {
    "symbol": "LYCA",
    "bias": "LONG",
-   "conf": 41,
+   "conf": 42,
    "source": "trade_setup"
   },
   {
-   "symbol": "PI",
-   "bias": "LONG",
-   "conf": 39,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "GRFS",
-   "bias": "SHORT",
-   "conf": 38,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "ELVN",
-   "bias": "LONG",
-   "conf": 35,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "HGV",
-   "bias": "NEUTRAL",
-   "conf": 25,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "USAR",
+   "symbol": "NTSK",
    "bias": "LONG",
    "conf": 24,
    "source": "insider_setup"
   },
   {
-   "symbol": "F",
+   "symbol": "MSTR",
    "bias": "SHORT",
-   "conf": 24,
+   "conf": 23,
    "source": "insider_setup"
   },
   {
-   "symbol": "LFST",
-   "bias": "SHORT",
-   "conf": 22,
-   "source": "insider_setup"
-  },
-  {
-   "symbol": "SMMT",
+   "symbol": "IONQ",
    "bias": "LONG",
-   "conf": 20,
+   "conf": 21,
+   "source": "insider_setup"
+  },
+  {
+   "symbol": "QBTS",
+   "bias": "LONG",
+   "conf": 21,
    "source": "insider_setup"
   }
  ]
