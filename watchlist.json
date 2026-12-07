@@ -1,68 +1,44 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-07",
  "tickers": [
   {
-   "symbol": "SAIC",
+   "symbol": "ATRC",
    "bias": "LONG",
-   "conf": 52,
+   "conf": 59,
    "source": "trade_setup"
   },
   {
-   "symbol": "DOO",
+   "symbol": "IONQ",
+   "bias": "LONG",
+   "conf": 56,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "FRHC",
    "bias": "SHORT",
-   "conf": 52,
+   "conf": 51,
    "source": "trade_setup"
   },
   {
-   "symbol": "DSGX",
-   "bias": "SHORT",
-   "conf": 49,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "SGHC",
-   "bias": "LONG",
-   "conf": 49,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "VSXY",
-   "bias": "SHORT",
-   "conf": 48,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "RGTI",
-   "bias": "LONG",
-   "conf": 47,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "QNT",
-   "bias": "LONG",
-   "conf": 47,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "PATH",
+   "symbol": "NVDA",
    "bias": "SHORT",
    "conf": 44,
    "source": "trade_setup"
   },
   {
-   "symbol": "DOCU",
-   "bias": "SHORT",
-   "conf": 43,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "LYCA",
+   "symbol": "KRSA",
    "bias": "LONG",
    "conf": 42,
    "source": "trade_setup"
   },
   {
-   "symbol": "NTSK",
+   "symbol": "SNDK",
+   "bias": "LONG",
+   "conf": 30,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "S",
    "bias": "LONG",
    "conf": 24,
    "source": "insider_setup"
@@ -74,9 +50,9 @@
    "source": "insider_setup"
   },
   {
-   "symbol": "IONQ",
+   "symbol": "RGTI",
    "bias": "LONG",
-   "conf": 21,
+   "conf": 22,
    "source": "insider_setup"
   },
   {
@@ -84,6 +60,30 @@
    "bias": "LONG",
    "conf": 21,
    "source": "insider_setup"
+  },
+  {
+   "symbol": "WULF",
+   "bias": "LONG",
+   "conf": 19,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "COO",
+   "bias": "NEUTRAL",
+   "conf": 15,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "LGN",
+   "bias": "LONG",
+   "conf": 5,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "TTAN",
+   "bias": "SHORT",
+   "conf": 3,
+   "source": "trade_setup"
   }
  ]
 }
