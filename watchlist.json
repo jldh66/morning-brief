@@ -1,89 +1,95 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "tickers": [
   {
-   "symbol": "ATRC",
+   "symbol": "MOD",
    "bias": "LONG",
-   "conf": 59,
+   "conf": 64,
    "source": "trade_setup"
   },
   {
-   "symbol": "IONQ",
+   "symbol": "BHFAP",
    "bias": "LONG",
-   "conf": 56,
+   "conf": 54,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "MAT",
+   "bias": "LONG",
+   "conf": 49,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "AD",
+   "bias": "LONG",
+   "conf": 47,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "DDS",
+   "bias": "SHORT",
+   "conf": 42,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "VERA",
+   "bias": "SHORT",
+   "conf": 39,
    "source": "trade_setup"
   },
   {
    "symbol": "FRHC",
    "bias": "SHORT",
-   "conf": 51,
+   "conf": 36,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "PBLS",
+   "bias": "LONG",
+   "conf": 33,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "SAIL",
+   "bias": "LONG",
+   "conf": 27,
    "source": "trade_setup"
   },
   {
    "symbol": "NVDA",
    "bias": "SHORT",
-   "conf": 44,
-   "source": "trade_setup"
+   "conf": 24,
+   "source": "insider_setup"
   },
   {
-   "symbol": "KRSA",
+   "symbol": "APLD",
+   "bias": "SHORT",
+   "conf": 22,
+   "source": "insider_setup"
+  },
+  {
+   "symbol": "IREN",
+   "bias": "SHORT",
+   "conf": 22,
+   "source": "insider_setup"
+  },
+  {
+   "symbol": "TSLA",
+   "bias": "SHORT",
+   "conf": 21,
+   "source": "insider_setup"
+  },
+  {
+   "symbol": "MWH",
    "bias": "LONG",
-   "conf": 42,
+   "conf": 6,
    "source": "trade_setup"
   },
   {
    "symbol": "SNDK",
    "bias": "LONG",
-   "conf": 30,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "S",
-   "bias": "LONG",
-   "conf": 24,
-   "source": "insider_setup"
-  },
-  {
-   "symbol": "MSTR",
-   "bias": "SHORT",
-   "conf": 23,
-   "source": "insider_setup"
-  },
-  {
-   "symbol": "RGTI",
-   "bias": "LONG",
-   "conf": 22,
-   "source": "insider_setup"
-  },
-  {
-   "symbol": "QBTS",
-   "bias": "LONG",
-   "conf": 21,
-   "source": "insider_setup"
-  },
-  {
-   "symbol": "WULF",
-   "bias": "LONG",
-   "conf": 19,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "COO",
-   "bias": "NEUTRAL",
-   "conf": 15,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "LGN",
-   "bias": "LONG",
-   "conf": 5,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "TTAN",
-   "bias": "SHORT",
    "conf": 3,
-   "source": "trade_setup"
+   "source": "insider_setup"
   }
  ]
 }
