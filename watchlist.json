@@ -1,95 +1,83 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "tickers": [
   {
    "symbol": "MOD",
-   "bias": "LONG",
-   "conf": 64,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "BHFAP",
-   "bias": "LONG",
-   "conf": 54,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "MAT",
    "bias": "LONG",
    "conf": 49,
    "source": "trade_setup"
   },
   {
-   "symbol": "AD",
-   "bias": "LONG",
+   "symbol": "JKHY",
+   "bias": "SHORT",
+   "conf": 49,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "THO",
+   "bias": "SHORT",
+   "conf": 48,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "COGT",
+   "bias": "SHORT",
    "conf": 47,
    "source": "trade_setup"
   },
   {
-   "symbol": "DDS",
-   "bias": "SHORT",
-   "conf": 42,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "VERA",
-   "bias": "SHORT",
-   "conf": 39,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "FRHC",
-   "bias": "SHORT",
-   "conf": 36,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "PBLS",
+   "symbol": "AGXI",
    "bias": "LONG",
-   "conf": 33,
+   "conf": 43,
    "source": "trade_setup"
   },
   {
    "symbol": "SAIL",
    "bias": "LONG",
-   "conf": 27,
+   "conf": 39,
    "source": "trade_setup"
   },
   {
-   "symbol": "NVDA",
-   "bias": "SHORT",
-   "conf": 24,
+   "symbol": "LAZ",
+   "bias": "LONG",
+   "conf": 38,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "ATEN",
+   "bias": "LONG",
+   "conf": 29,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "CMCSA",
+   "bias": "LONG",
+   "conf": 25,
    "source": "insider_setup"
   },
   {
-   "symbol": "APLD",
+   "symbol": "MBX",
+   "bias": "SHORT",
+   "conf": 23,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "CSCO",
+   "bias": "LONG",
+   "conf": 23,
+   "source": "insider_setup"
+  },
+  {
+   "symbol": "LYFT",
    "bias": "SHORT",
    "conf": 22,
    "source": "insider_setup"
   },
   {
-   "symbol": "IREN",
-   "bias": "SHORT",
-   "conf": 22,
-   "source": "insider_setup"
-  },
-  {
-   "symbol": "TSLA",
-   "bias": "SHORT",
-   "conf": 21,
-   "source": "insider_setup"
-  },
-  {
-   "symbol": "MWH",
-   "bias": "LONG",
-   "conf": 6,
+   "symbol": "ESTC",
+   "bias": "NEUTRAL",
+   "conf": 10,
    "source": "trade_setup"
-  },
-  {
-   "symbol": "SNDK",
-   "bias": "LONG",
-   "conf": 3,
-   "source": "insider_setup"
   }
  ]
 }
