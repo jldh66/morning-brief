@@ -1,77 +1,83 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "tickers": [
   {
-   "symbol": "ADBE",
-   "bias": "SHORT",
-   "conf": 60,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "DNTH",
+   "symbol": "BRC",
    "bias": "LONG",
-   "conf": 53,
+   "conf": 58,
    "source": "trade_setup"
   },
   {
-   "symbol": "MBX",
+   "symbol": "BIRK",
+   "bias": "SHORT",
+   "conf": 49,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "VSEC",
+   "bias": "SHORT",
+   "conf": 48,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "GPI",
    "bias": "LONG",
    "conf": 48,
    "source": "trade_setup"
   },
   {
-   "symbol": "MSTR",
+   "symbol": "BLLN",
    "bias": "SHORT",
-   "conf": 44,
+   "conf": 45,
    "source": "trade_setup"
   },
   {
-   "symbol": "CAMT",
-   "bias": "SHORT",
-   "conf": 43,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "AMPL",
-   "bias": "SHORT",
-   "conf": 42,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "NAVN",
+   "symbol": "VKTX",
    "bias": "LONG",
-   "conf": 40,
+   "conf": 41,
    "source": "trade_setup"
   },
   {
-   "symbol": "NTRS",
-   "bias": "SHORT",
-   "conf": 37,
+   "symbol": "MBX",
+   "bias": "LONG",
+   "conf": 38,
    "source": "trade_setup"
   },
   {
-   "symbol": "LAZ",
+   "symbol": "GRAL",
    "bias": "SHORT",
    "conf": 35,
    "source": "trade_setup"
   },
   {
-   "symbol": "MOD",
+   "symbol": "PL",
    "bias": "LONG",
+   "conf": 28,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "MSTR",
+   "bias": "SHORT",
    "conf": 24,
    "source": "insider_setup"
   },
   {
-   "symbol": "WLY",
-   "bias": "LONG",
-   "conf": 23,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "CHWY",
-   "bias": "LONG",
+   "symbol": "APLD",
+   "bias": "SHORT",
    "conf": 22,
    "source": "insider_setup"
+  },
+  {
+   "symbol": "SKYD",
+   "bias": "LONG",
+   "conf": 21,
+   "source": "insider_setup"
+  },
+  {
+   "symbol": "NIO",
+   "bias": "NEUTRAL",
+   "conf": 20,
+   "source": "trade_setup"
   }
  ]
 }
