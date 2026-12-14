@@ -1,82 +1,88 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-14",
  "tickers": [
   {
-   "symbol": "BRC",
+   "symbol": "LIFE",
    "bias": "LONG",
-   "conf": 58,
+   "conf": 56,
    "source": "trade_setup"
   },
   {
-   "symbol": "BIRK",
+   "symbol": "TRLN",
+   "bias": "LONG",
+   "conf": 50,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "FIZZ",
    "bias": "SHORT",
-   "conf": 49,
+   "conf": 47,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "PFG",
+   "bias": "SHORT",
+   "conf": 47,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "MMYT",
+   "bias": "LONG",
+   "conf": 44,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "HP",
+   "bias": "SHORT",
+   "conf": 42,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "CRC",
+   "bias": "SHORT",
+   "conf": 42,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "CHRD",
+   "bias": "SHORT",
+   "conf": 39,
    "source": "trade_setup"
   },
   {
    "symbol": "VSEC",
    "bias": "SHORT",
-   "conf": 48,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "GPI",
-   "bias": "LONG",
-   "conf": 48,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "BLLN",
-   "bias": "SHORT",
-   "conf": 45,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "VKTX",
-   "bias": "LONG",
-   "conf": 41,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "MBX",
-   "bias": "LONG",
    "conf": 38,
    "source": "trade_setup"
   },
   {
-   "symbol": "GRAL",
-   "bias": "SHORT",
-   "conf": 35,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "PL",
+   "symbol": "SHOP",
    "bias": "LONG",
-   "conf": 28,
-   "source": "trade_setup"
+   "conf": 24,
+   "source": "insider_setup"
   },
   {
-   "symbol": "MSTR",
+   "symbol": "GME",
    "bias": "SHORT",
    "conf": 24,
    "source": "insider_setup"
   },
   {
-   "symbol": "APLD",
+   "symbol": "HBAN",
    "bias": "SHORT",
-   "conf": 22,
+   "conf": 23,
    "source": "insider_setup"
   },
   {
-   "symbol": "SKYD",
+   "symbol": "AVGO",
    "bias": "LONG",
-   "conf": 21,
+   "conf": 23,
    "source": "insider_setup"
   },
   {
-   "symbol": "NIO",
-   "bias": "NEUTRAL",
-   "conf": 20,
+   "symbol": "SEZL",
+   "bias": "LONG",
+   "conf": 11,
    "source": "trade_setup"
   }
  ]
