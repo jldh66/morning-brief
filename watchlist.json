@@ -1,89 +1,95 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "tickers": [
   {
-   "symbol": "LIFE",
+   "symbol": "ORKA",
    "bias": "LONG",
-   "conf": 56,
+   "conf": 64,
    "source": "trade_setup"
   },
   {
-   "symbol": "TRLN",
+   "symbol": "USLM",
+   "bias": "SHORT",
+   "conf": 48,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "KRSA",
    "bias": "LONG",
-   "conf": 50,
+   "conf": 46,
    "source": "trade_setup"
   },
   {
-   "symbol": "FIZZ",
-   "bias": "SHORT",
-   "conf": 47,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "PFG",
-   "bias": "SHORT",
-   "conf": 47,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "MMYT",
+   "symbol": "ORCL",
    "bias": "LONG",
-   "conf": 44,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "HP",
-   "bias": "SHORT",
    "conf": 42,
    "source": "trade_setup"
   },
   {
-   "symbol": "CRC",
+   "symbol": "LNC",
    "bias": "SHORT",
-   "conf": 42,
+   "conf": 41,
    "source": "trade_setup"
   },
   {
-   "symbol": "CHRD",
-   "bias": "SHORT",
+   "symbol": "COAG",
+   "bias": "LONG",
    "conf": 39,
    "source": "trade_setup"
   },
   {
-   "symbol": "VSEC",
-   "bias": "SHORT",
-   "conf": 38,
+   "symbol": "MAAS",
+   "bias": "LONG",
+   "conf": 37,
    "source": "trade_setup"
   },
   {
-   "symbol": "SHOP",
+   "symbol": "CTRI",
    "bias": "LONG",
+   "conf": 37,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "VGNT",
+   "bias": "SHORT",
+   "conf": 29,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "MSGR",
+   "bias": "LONG",
+   "conf": 27,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "USAR",
+   "bias": "SHORT",
+   "conf": 25,
+   "source": "insider_setup"
+  },
+  {
+   "symbol": "STLA",
+   "bias": "SHORT",
+   "conf": 25,
+   "source": "insider_setup"
+  },
+  {
+   "symbol": "CMG",
+   "bias": "SHORT",
    "conf": 24,
    "source": "insider_setup"
   },
   {
-   "symbol": "GME",
+   "symbol": "BMY",
    "bias": "SHORT",
-   "conf": 24,
+   "conf": 22,
    "source": "insider_setup"
   },
   {
-   "symbol": "HBAN",
-   "bias": "SHORT",
-   "conf": 23,
-   "source": "insider_setup"
-  },
-  {
-   "symbol": "AVGO",
+   "symbol": "SKYD",
    "bias": "LONG",
-   "conf": 23,
+   "conf": 21,
    "source": "insider_setup"
-  },
-  {
-   "symbol": "SEZL",
-   "bias": "LONG",
-   "conf": 11,
-   "source": "trade_setup"
   }
  ]
 }
