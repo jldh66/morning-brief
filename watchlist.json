@@ -1,94 +1,88 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "tickers": [
   {
-   "symbol": "ORKA",
-   "bias": "LONG",
-   "conf": 64,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "USLM",
+   "symbol": "ZGN",
    "bias": "SHORT",
    "conf": 48,
    "source": "trade_setup"
   },
   {
-   "symbol": "KRSA",
-   "bias": "LONG",
-   "conf": 46,
+   "symbol": "WF",
+   "bias": "SHORT",
+   "conf": 48,
    "source": "trade_setup"
   },
   {
-   "symbol": "ORCL",
-   "bias": "LONG",
-   "conf": 42,
+   "symbol": "HGV",
+   "bias": "SHORT",
+   "conf": 44,
    "source": "trade_setup"
   },
   {
-   "symbol": "LNC",
+   "symbol": "MANE",
+   "bias": "LONG",
+   "conf": 43,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "KB",
+   "bias": "SHORT",
+   "conf": 43,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "SHG",
    "bias": "SHORT",
    "conf": 41,
    "source": "trade_setup"
   },
   {
-   "symbol": "COAG",
-   "bias": "LONG",
-   "conf": 39,
+   "symbol": "LB",
+   "bias": "SHORT",
+   "conf": 41,
    "source": "trade_setup"
   },
   {
-   "symbol": "MAAS",
-   "bias": "LONG",
-   "conf": 37,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "CTRI",
+   "symbol": "TKC",
    "bias": "LONG",
    "conf": 37,
    "source": "trade_setup"
   },
   {
-   "symbol": "VGNT",
-   "bias": "SHORT",
-   "conf": 29,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "MSGR",
+   "symbol": "PRAX",
    "bias": "LONG",
-   "conf": 27,
+   "conf": 32,
    "source": "trade_setup"
   },
   {
-   "symbol": "USAR",
+   "symbol": "GRAL",
    "bias": "SHORT",
-   "conf": 25,
-   "source": "insider_setup"
+   "conf": 30,
+   "source": "trade_setup"
   },
   {
-   "symbol": "STLA",
-   "bias": "SHORT",
-   "conf": 25,
-   "source": "insider_setup"
-  },
-  {
-   "symbol": "CMG",
-   "bias": "SHORT",
+   "symbol": "PRM",
+   "bias": "LONG",
    "conf": 24,
    "source": "insider_setup"
   },
   {
-   "symbol": "BMY",
+   "symbol": "ORCL",
+   "bias": "LONG",
+   "conf": 22,
+   "source": "insider_setup"
+  },
+  {
+   "symbol": "PFE",
    "bias": "SHORT",
    "conf": 22,
    "source": "insider_setup"
   },
   {
-   "symbol": "SKYD",
+   "symbol": "NIO",
    "bias": "LONG",
-   "conf": 21,
+   "conf": 18,
    "source": "insider_setup"
   }
  ]
