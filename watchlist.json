@@ -1,6 +1,12 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "tickers": [
+  {
+   "symbol": "EXK",
+   "bias": "LONG",
+   "conf": 53,
+   "source": "trade_setup"
+  },
   {
    "symbol": "ZGN",
    "bias": "SHORT",
@@ -8,81 +14,63 @@
    "source": "trade_setup"
   },
   {
-   "symbol": "WF",
+   "symbol": "HEI-A",
    "bias": "SHORT",
    "conf": 48,
    "source": "trade_setup"
   },
   {
-   "symbol": "HGV",
+   "symbol": "AXSM",
    "bias": "SHORT",
    "conf": 44,
    "source": "trade_setup"
   },
   {
-   "symbol": "MANE",
+   "symbol": "ENTG",
    "bias": "LONG",
-   "conf": 43,
+   "conf": 40,
    "source": "trade_setup"
   },
   {
-   "symbol": "KB",
-   "bias": "SHORT",
-   "conf": 43,
+   "symbol": "BRVE",
+   "bias": "LONG",
+   "conf": 38,
    "source": "trade_setup"
   },
   {
-   "symbol": "SHG",
-   "bias": "SHORT",
-   "conf": 41,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "LB",
-   "bias": "SHORT",
-   "conf": 41,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "TKC",
+   "symbol": "MAAS",
    "bias": "LONG",
    "conf": 37,
    "source": "trade_setup"
   },
   {
-   "symbol": "PRAX",
-   "bias": "LONG",
-   "conf": 32,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "GRAL",
+   "symbol": "BMNR",
    "bias": "SHORT",
-   "conf": 30,
+   "conf": 33,
    "source": "trade_setup"
   },
   {
-   "symbol": "PRM",
-   "bias": "LONG",
+   "symbol": "AG",
+   "bias": "SHORT",
+   "conf": 31,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "STLA",
+   "bias": "SHORT",
+   "conf": 25,
+   "source": "insider_setup"
+  },
+  {
+   "symbol": "MSTR",
+   "bias": "SHORT",
    "conf": 24,
-   "source": "insider_setup"
+   "source": "trade_setup"
   },
   {
-   "symbol": "ORCL",
+   "symbol": "CRWV",
    "bias": "LONG",
-   "conf": 22,
-   "source": "insider_setup"
-  },
-  {
-   "symbol": "PFE",
-   "bias": "SHORT",
-   "conf": 22,
-   "source": "insider_setup"
-  },
-  {
-   "symbol": "NIO",
-   "bias": "LONG",
-   "conf": 18,
+   "conf": 2,
    "source": "insider_setup"
   }
  ]
