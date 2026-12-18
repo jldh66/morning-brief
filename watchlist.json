@@ -1,32 +1,38 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "tickers": [
   {
-   "symbol": "EXK",
+   "symbol": "KMX",
    "bias": "LONG",
-   "conf": 53,
+   "conf": 56,
    "source": "trade_setup"
   },
   {
-   "symbol": "ZGN",
+   "symbol": "MSTR",
    "bias": "SHORT",
-   "conf": 48,
+   "conf": 54,
    "source": "trade_setup"
   },
   {
-   "symbol": "HEI-A",
+   "symbol": "LEN-B",
    "bias": "SHORT",
-   "conf": 48,
+   "conf": 49,
    "source": "trade_setup"
   },
   {
-   "symbol": "AXSM",
+   "symbol": "SPOT",
    "bias": "SHORT",
-   "conf": 44,
+   "conf": 43,
    "source": "trade_setup"
   },
   {
-   "symbol": "ENTG",
+   "symbol": "SKYD",
+   "bias": "LONG",
+   "conf": 41,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "CECO",
    "bias": "LONG",
    "conf": 40,
    "source": "trade_setup"
@@ -38,39 +44,33 @@
    "source": "trade_setup"
   },
   {
-   "symbol": "MAAS",
-   "bias": "LONG",
-   "conf": 37,
-   "source": "trade_setup"
-  },
-  {
    "symbol": "BMNR",
-   "bias": "SHORT",
-   "conf": 33,
+   "bias": "LONG",
+   "conf": 28,
    "source": "trade_setup"
   },
   {
-   "symbol": "AG",
-   "bias": "SHORT",
-   "conf": 31,
+   "symbol": "MU",
+   "bias": "LONG",
+   "conf": 26,
    "source": "trade_setup"
   },
   {
-   "symbol": "STLA",
-   "bias": "SHORT",
+   "symbol": "SNDK",
+   "bias": "LONG",
    "conf": 25,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "NVDA",
+   "bias": "LONG",
+   "conf": 23,
    "source": "insider_setup"
   },
   {
-   "symbol": "MSTR",
+   "symbol": "CIFR",
    "bias": "SHORT",
-   "conf": 24,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "CRWV",
-   "bias": "LONG",
-   "conf": 2,
+   "conf": 6,
    "source": "insider_setup"
   }
  ]
