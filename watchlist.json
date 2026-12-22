@@ -1,88 +1,88 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "tickers": [
   {
-   "symbol": "QNT",
-   "bias": "LONG",
-   "conf": 57,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "ATEN",
-   "bias": "LONG",
-   "conf": 55,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "RHP",
+   "symbol": "KSS",
    "bias": "SHORT",
-   "conf": 53,
+   "conf": 48,
    "source": "trade_setup"
   },
   {
-   "symbol": "XE",
-   "bias": "LONG",
-   "conf": 51,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "OKLO",
-   "bias": "LONG",
-   "conf": 51,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "LEN-B",
-   "bias": "SHORT",
-   "conf": 49,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "LBTYB",
+   "symbol": "ASTS",
    "bias": "LONG",
    "conf": 47,
    "source": "trade_setup"
   },
   {
-   "symbol": "ROIV",
-   "bias": "SHORT",
-   "conf": 45,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "HRMY",
+   "symbol": "AGLT",
    "bias": "LONG",
-   "conf": 43,
+   "conf": 42,
    "source": "trade_setup"
   },
   {
-   "symbol": "BRVE",
+   "symbol": "XE",
+   "bias": "LONG",
+   "conf": 42,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "CALX",
+   "bias": "LONG",
+   "conf": 39,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "PBLS",
    "bias": "LONG",
    "conf": 38,
    "source": "trade_setup"
   },
   {
-   "symbol": "ANT",
+   "symbol": "CSGP",
    "bias": "LONG",
-   "conf": 29,
+   "conf": 36,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "SNDK",
+   "bias": "LONG",
+   "conf": 35,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "ALAB",
+   "bias": "LONG",
+   "conf": 31,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "SSNC",
+   "bias": "LONG",
+   "conf": 23,
    "source": "insider_setup"
   },
   {
-   "symbol": "MOS",
+   "symbol": "RIVN",
    "bias": "LONG",
-   "conf": 24,
+   "conf": 22,
    "source": "insider_setup"
   },
   {
-   "symbol": "BB",
+   "symbol": "ONDS",
    "bias": "LONG",
-   "conf": 24,
+   "conf": 21,
    "source": "insider_setup"
   },
   {
-   "symbol": "CCL",
-   "bias": "LONG",
-   "conf": 24,
+   "symbol": "BOOT",
+   "bias": "NEUTRAL",
+   "conf": 15,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "STLA",
+   "bias": "SHORT",
+   "conf": 2,
    "source": "insider_setup"
   }
  ]
