@@ -1,89 +1,83 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "tickers": [
   {
-   "symbol": "KSS",
+   "symbol": "MP",
+   "bias": "LONG",
+   "conf": 62,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "USAR",
    "bias": "SHORT",
-   "conf": 48,
+   "conf": 50,
    "source": "trade_setup"
   },
   {
-   "symbol": "ASTS",
+   "symbol": "TARS",
+   "bias": "SHORT",
+   "conf": 34,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "WIX",
+   "bias": "SHORT",
+   "conf": 25,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "ACLS",
    "bias": "LONG",
-   "conf": 47,
+   "conf": 23,
    "source": "trade_setup"
   },
   {
-   "symbol": "AGLT",
-   "bias": "LONG",
-   "conf": 42,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "XE",
-   "bias": "LONG",
-   "conf": 42,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "CALX",
-   "bias": "LONG",
-   "conf": 39,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "PBLS",
-   "bias": "LONG",
-   "conf": 38,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "CSGP",
-   "bias": "LONG",
-   "conf": 36,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "SNDK",
-   "bias": "LONG",
-   "conf": 35,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "ALAB",
-   "bias": "LONG",
-   "conf": 31,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "SSNC",
+   "symbol": "IREN",
    "bias": "LONG",
    "conf": 23,
    "source": "insider_setup"
   },
   {
-   "symbol": "RIVN",
-   "bias": "LONG",
-   "conf": 22,
-   "source": "insider_setup"
+   "symbol": "PLSE",
+   "bias": "NEUTRAL",
+   "conf": 21,
+   "source": "trade_setup"
   },
   {
-   "symbol": "ONDS",
+   "symbol": "NNI",
+   "bias": "SHORT",
+   "conf": 21,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "IONQ",
    "bias": "LONG",
    "conf": 21,
    "source": "insider_setup"
   },
   {
-   "symbol": "BOOT",
-   "bias": "NEUTRAL",
-   "conf": 15,
+   "symbol": "TREX",
+   "bias": "SHORT",
+   "conf": 20,
    "source": "trade_setup"
   },
   {
-   "symbol": "STLA",
+   "symbol": "KBR",
+   "bias": "SHORT",
+   "conf": 7,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "MSTR",
+   "bias": "SHORT",
+   "conf": 3,
+   "source": "insider_setup"
+  },
+  {
+   "symbol": "GDDY",
    "bias": "SHORT",
    "conf": 2,
-   "source": "insider_setup"
+   "source": "trade_setup"
   }
  ]
 }
