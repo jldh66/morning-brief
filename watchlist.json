@@ -1,82 +1,70 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "tickers": [
   {
-   "symbol": "MP",
+   "symbol": "AGLT",
    "bias": "LONG",
-   "conf": 62,
+   "conf": 58,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "ANT",
+   "bias": "LONG",
+   "conf": 55,
    "source": "trade_setup"
   },
   {
    "symbol": "USAR",
-   "bias": "SHORT",
-   "conf": 50,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "TARS",
-   "bias": "SHORT",
-   "conf": 34,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "WIX",
-   "bias": "SHORT",
-   "conf": 25,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "ACLS",
    "bias": "LONG",
-   "conf": 23,
+   "conf": 49,
    "source": "trade_setup"
   },
   {
-   "symbol": "IREN",
+   "symbol": "HSAI",
    "bias": "LONG",
-   "conf": 23,
+   "conf": 48,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "MP",
+   "bias": "LONG",
+   "conf": 47,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "ALM",
+   "bias": "LONG",
+   "conf": 43,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "WING",
+   "bias": "LONG",
+   "conf": 39,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "POWI",
+   "bias": "LONG",
+   "conf": 38,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "APLD",
+   "bias": "LONG",
+   "conf": 24,
    "source": "insider_setup"
-  },
-  {
-   "symbol": "PLSE",
-   "bias": "NEUTRAL",
-   "conf": 21,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "NNI",
-   "bias": "SHORT",
-   "conf": 21,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "IONQ",
-   "bias": "LONG",
-   "conf": 21,
-   "source": "insider_setup"
-  },
-  {
-   "symbol": "TREX",
-   "bias": "SHORT",
-   "conf": 20,
-   "source": "trade_setup"
   },
   {
    "symbol": "KBR",
    "bias": "SHORT",
-   "conf": 7,
+   "conf": 17,
    "source": "trade_setup"
   },
   {
-   "symbol": "MSTR",
-   "bias": "SHORT",
-   "conf": 3,
-   "source": "insider_setup"
-  },
-  {
-   "symbol": "GDDY",
-   "bias": "SHORT",
-   "conf": 2,
+   "symbol": "VERA",
+   "bias": "NEUTRAL",
+   "conf": 1,
    "source": "trade_setup"
   }
  ]
