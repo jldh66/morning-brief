@@ -1,70 +1,64 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "tickers": [
   {
    "symbol": "AGLT",
    "bias": "LONG",
-   "conf": 58,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "ANT",
-   "bias": "LONG",
-   "conf": 55,
+   "conf": 63,
    "source": "trade_setup"
   },
   {
    "symbol": "USAR",
    "bias": "LONG",
-   "conf": 49,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "HSAI",
-   "bias": "LONG",
-   "conf": 48,
+   "conf": 59,
    "source": "trade_setup"
   },
   {
    "symbol": "MP",
    "bias": "LONG",
+   "conf": 57,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "IREN",
+   "bias": "LONG",
+   "conf": 49,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "MAAS",
+   "bias": "LONG",
    "conf": 47,
    "source": "trade_setup"
   },
   {
-   "symbol": "ALM",
+   "symbol": "MSTR",
+   "bias": "LONG",
+   "conf": 47,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "ONDS",
+   "bias": "LONG",
+   "conf": 46,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "HSAI",
    "bias": "LONG",
    "conf": 43,
    "source": "trade_setup"
   },
   {
-   "symbol": "WING",
+   "symbol": "XE",
    "bias": "LONG",
-   "conf": 39,
+   "conf": 33,
    "source": "trade_setup"
   },
   {
-   "symbol": "POWI",
+   "symbol": "BEP",
    "bias": "LONG",
-   "conf": 38,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "APLD",
-   "bias": "LONG",
-   "conf": 24,
-   "source": "insider_setup"
-  },
-  {
-   "symbol": "KBR",
-   "bias": "SHORT",
    "conf": 17,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "VERA",
-   "bias": "NEUTRAL",
-   "conf": 1,
    "source": "trade_setup"
   }
  ]
