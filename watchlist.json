@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "tickers": [
   {
    "symbol": "USAR",
@@ -8,76 +8,70 @@
    "source": "trade_setup"
   },
   {
-   "symbol": "NLST",
-   "bias": "LONG",
-   "conf": 64,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "YOU",
-   "bias": "LONG",
-   "conf": 37,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "PLSE",
+   "symbol": "MAAS",
    "bias": "SHORT",
-   "conf": 37,
+   "conf": 51,
    "source": "trade_setup"
   },
   {
-   "symbol": "DAVE",
-   "bias": "SHORT",
-   "conf": 36,
+   "symbol": "NMM",
+   "bias": "LONG",
+   "conf": 49,
    "source": "trade_setup"
   },
   {
    "symbol": "IONQ",
    "bias": "SHORT",
-   "conf": 33,
+   "conf": 43,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "TNK",
+   "bias": "LONG",
+   "conf": 40,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "CHYM",
+   "bias": "SHORT",
+   "conf": 40,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "PAYP",
+   "bias": "SHORT",
+   "conf": 37,
+   "source": "trade_setup"
+  },
+  {
+   "symbol": "FRHC",
+   "bias": "SHORT",
+   "conf": 36,
    "source": "trade_setup"
   },
   {
    "symbol": "PLBL",
-   "bias": "LONG",
-   "conf": 32,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "XPEV",
    "bias": "SHORT",
-   "conf": 32,
+   "conf": 35,
    "source": "trade_setup"
   },
   {
-   "symbol": "MAAS",
+   "symbol": "BILI",
    "bias": "SHORT",
-   "conf": 27,
+   "conf": 25,
    "source": "trade_setup"
   },
   {
-   "symbol": "STLA",
-   "bias": "LONG",
-   "conf": 22,
+   "symbol": "QBTS",
+   "bias": "SHORT",
+   "conf": 24,
    "source": "insider_setup"
   },
   {
-   "symbol": "MP",
-   "bias": "LONG",
-   "conf": 22,
-   "source": "insider_setup"
-  },
-  {
-   "symbol": "ONDS",
-   "bias": "LONG",
+   "symbol": "CIFR",
+   "bias": "SHORT",
    "conf": 21,
    "source": "insider_setup"
-  },
-  {
-   "symbol": "ASO",
-   "bias": "LONG",
-   "conf": 17,
-   "source": "trade_setup"
   }
  ]
 }
