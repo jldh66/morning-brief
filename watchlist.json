@@ -1,10 +1,10 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "tickers": [
   {
-   "symbol": "USAR",
+   "symbol": "RBRK",
    "bias": "LONG",
-   "conf": 64,
+   "conf": 59,
    "source": "trade_setup"
   },
   {
@@ -14,37 +14,31 @@
    "source": "trade_setup"
   },
   {
-   "symbol": "NMM",
-   "bias": "LONG",
+   "symbol": "FIGS",
+   "bias": "SHORT",
    "conf": 49,
    "source": "trade_setup"
   },
   {
-   "symbol": "IONQ",
-   "bias": "SHORT",
-   "conf": 43,
+   "symbol": "CVLT",
+   "bias": "LONG",
+   "conf": 44,
    "source": "trade_setup"
   },
   {
-   "symbol": "TNK",
+   "symbol": "ATEN",
    "bias": "LONG",
    "conf": 40,
    "source": "trade_setup"
   },
   {
-   "symbol": "CHYM",
+   "symbol": "WT",
    "bias": "SHORT",
-   "conf": 40,
+   "conf": 38,
    "source": "trade_setup"
   },
   {
-   "symbol": "PAYP",
-   "bias": "SHORT",
-   "conf": 37,
-   "source": "trade_setup"
-  },
-  {
-   "symbol": "FRHC",
+   "symbol": "BRVE",
    "bias": "SHORT",
    "conf": 36,
    "source": "trade_setup"
@@ -56,22 +50,40 @@
    "source": "trade_setup"
   },
   {
-   "symbol": "BILI",
+   "symbol": "TARS",
    "bias": "SHORT",
-   "conf": 25,
+   "conf": 34,
    "source": "trade_setup"
   },
   {
-   "symbol": "QBTS",
-   "bias": "SHORT",
+   "symbol": "S",
+   "bias": "LONG",
+   "conf": 25,
+   "source": "insider_setup"
+  },
+  {
+   "symbol": "BB",
+   "bias": "LONG",
    "conf": 24,
    "source": "insider_setup"
   },
   {
-   "symbol": "CIFR",
-   "bias": "SHORT",
+   "symbol": "USAR",
+   "bias": "LONG",
+   "conf": 24,
+   "source": "insider_setup"
+  },
+  {
+   "symbol": "IONQ",
+   "bias": "LONG",
    "conf": 21,
    "source": "insider_setup"
+  },
+  {
+   "symbol": "BMNR",
+   "bias": "SHORT",
+   "conf": 3,
+   "source": "trade_setup"
   }
  ]
 }
